@@ -1,0 +1,4 @@
+# shellcheck shell=sh
+# Sourced by Debian's /usr/bin/chromium wrapper.
+# Chromium runs unprivileged inside the container, where its sandbox cannot work.
+export CHROMIUM_FLAGS="$CHROMIUM_FLAGS --no-sandbox"
